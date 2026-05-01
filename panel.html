@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FF Panel</title>
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#1d2b64,#f8cdda);
+  color:white;
+  text-align:center;
+}
+
+h1 {
+  margin-top:20px;
+  font-size:24px;
+}
+
+.container {
+  padding:15px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  margin:15px 0;
+  padding:15px;
+  border-radius:15px;
+  box-shadow:0 0 10px rgba(0,0,0,0.3);
+  animation: float 2s infinite alternate;
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-6px); }
+}
+
+button {
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(45deg,#00c853,#b2ff59);
+  color:black;
+  font-size:15px;
+}
+
+#live {
+  margin-top:10px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+<h1>💎 FF PREMIUM PANEL 💎</h1>
+
+<div class="container">
+
+<div class="card">
+  <h3>Basic Panel</h3>
+  <p>ESP + Aim Assist</p>
+  <a href="https://t.me/+SA8Quy_Uge8xZDc1" target="_blank">
+    <button>Buy Now</button>
+  </a>
+</div>
+
+<div class="card">
+  <h3>Pro Panel</h3>
+  <p>All Hacks + Anti Ban</p>
+  <a href="https://t.me/+SA8Quy_Uge8xZDc1" target="_blank">
+    <button>Buy Now</button>
+  </a>
+</div>
+
+</div>
+
+<p id="live"></p>
+
+<script>
+setInterval(()=>{
+  let num = Math.floor(Math.random()*50)+10;
+  document.getElementById("live").innerText="Users Online: "+num;
+},2000);
+</script>
+
+</body>
+</html>
